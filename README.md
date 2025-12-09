@@ -48,11 +48,11 @@ This project demonstrates clean UI structure, reusable components, and dynamic p
 - **Conditional Rendering (Sale badge & pricing)**
 - **Clean UI separation using CSS files**
 
----
+
 
 ## 🧩 Key UI Flow
 
-```txt
+
 App
  └── Product Grid
       ├── ProductCard
